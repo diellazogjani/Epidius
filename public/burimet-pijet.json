@@ -1,0 +1,52 @@
+[
+  {
+    "id": 44,
+    "name": "Ujë mineral",
+    "image": "/images/44.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "uje mineral.png",
+    "adaptation": "Optimizim WebP 720×540",
+    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": 51,
+    "name": "Golden Eagle",
+    "image": "/images/51.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "golden eagle.avif",
+    "adaptation": "Optimizim WebP 720×540",
+    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": "50-limon",
+    "name": "Laçin – Limon",
+    "image": "/images/lacin-limon.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "lacin lemon.png",
+    "adaptation": "Kornizë 720×540 dhe optimizim WebP",
+    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": "50-mandarine",
+    "name": "Laçin – Mandarinë",
+    "image": "/images/lacin-mandarine.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "lacin mandarine.png",
+    "adaptation": "Kornizë 720×540 dhe optimizim WebP",
+    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": "50-shege",
+    "name": "Laçin – Shegë",
+    "image": "/images/lacin-shege.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "lacin shege.jpg",
+    "adaptation": "Kornizë 720×540 dhe optimizim WebP",
+    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+  }
+]
