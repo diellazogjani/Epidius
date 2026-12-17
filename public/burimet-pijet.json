@@ -5,9 +5,9 @@
     "image": "/images/44.webp",
     "type": "user",
     "source": "Fotografi e dërguar nga përdoruesi",
-    "filename": "uje mineral.png",
-    "adaptation": "Optimizim WebP 720×540",
-    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+    "filename": "uji mineral.jpg",
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
   },
   {
     "id": 51,
@@ -16,8 +16,8 @@
     "type": "user",
     "source": "Fotografi e dërguar nga përdoruesi",
     "filename": "golden eagle.avif",
-    "adaptation": "Optimizim WebP 720×540",
-    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
   },
   {
     "id": "50-limon",
@@ -26,8 +26,8 @@
     "type": "user",
     "source": "Fotografi e dërguar nga përdoruesi",
     "filename": "lacin lemon.png",
-    "adaptation": "Kornizë 720×540 dhe optimizim WebP",
-    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
   },
   {
     "id": "50-mandarine",
@@ -36,8 +36,8 @@
     "type": "user",
     "source": "Fotografi e dërguar nga përdoruesi",
     "filename": "lacin mandarine.png",
-    "adaptation": "Kornizë 720×540 dhe optimizim WebP",
-    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
   },
   {
     "id": "50-shege",
@@ -46,7 +46,34 @@
     "type": "user",
     "source": "Fotografi e dërguar nga përdoruesi",
     "filename": "lacin shege.jpg",
-    "adaptation": "Kornizë 720×540 dhe optimizim WebP",
-    "note": "Fotografi e dërguar nga përdoruesi; leja e publikimit nuk është verifikuar."
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": "63",
+    "image": "/images/63.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "ajran.jpg",
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": "62",
+    "image": "/images/62.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "jogurt.webp",
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
+  },
+  {
+    "id": "57",
+    "image": "/images/57.webp",
+    "type": "user",
+    "source": "Fotografi e dërguar nga përdoruesi",
+    "filename": "uje natyral.jpg",
+    "adaptation": "WebP 720×540, pa prerje",
+    "note": "Leja e publikimit nuk është verifikuar."
   }
 ]

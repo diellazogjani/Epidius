@@ -6,3 +6,6 @@
 .delivery-pin{background:#a58759;color:white;border:3px solid white;border-radius:50%;text-align:center;line-height:24px;box-shadow:0 2px 8px #0006}.checkout-fields .wide-field small{display:block;margin:8px 0}.checkout-fields .wide-field button{margin-top:8px}
 
 .ep-food-title{display:flex;align-items:start;justify-content:space-between;gap:8px}.ep-food-title button{background:none;border:0;color:#876b42;font-size:25px;padding:0 4px}.ep-offline{padding:12px;background:#eee0be;border-radius:8px}.food-bottom button:disabled{opacity:.45;cursor:not-allowed}
+
+/* Homepage performance and readable contrast */
+.home-hero{position:relative;isolation:isolate;background:#191a16;overflow:hidden}.home-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2}.home-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,13,10,.72),rgba(15,13,10,.25));z-index:-1}main .eyebrow{color:#765b36}.home-hero .eyebrow{color:#e4c79a}main .primary{background:#765b36;color:#fff}

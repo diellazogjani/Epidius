@@ -1,4 +1,2 @@
-'use client';
-import {useEffect,useState} from 'react';
-const labels:Record<string,string>={ne_pritje:'Në pritje',konfirmuar:'E pranuar',ne_pergatitje:'Në përgatitje',gati:'Gati',derguar:'Në dërgesë',perfunduar:'E përfunduar',refuzuar:'E refuzuar'};
-export default function Tracking(){const [order,setOrder]=useState<{id:string;status:string;total:string}|null>(null),[message,setMessage]=useState('Duke kontrolluar...');useEffect(()=>{const token=localStorage.getItem('epidius-tracking');if(!token){setMessage('Nuk ka porosi të ruajtur në këtë pajisje.');return}let active=true;async function load(){try{const r=await fetch('/api/tracking',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token})});const d=await r.json();if(active){if(r.ok){setOrder(d);setMessage('')}else setMessage(d.message)}}catch{if(active)setMessage('Pa lidhje. Statusi i fundit mund të jetë i vjetruar.')}}load();const timer=setInterval(load,5000);return()=>{active=false;clearInterval(timer)}},[]);return <main><a href="/menu">← Menuja</a><h1>Porosia ime</h1>{order&&<article><h2>Porosia #{order.id}</h2><p role="status">{labels[order.status]||order.status}</p><p>Totali: {order.total} €</p></article>}<p role="status">{message}</p></main>}
+import {redirect} from 'next/navigation';
+export default function Tracking(){redirect('/llogaria');}
